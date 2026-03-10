@@ -1,0 +1,12 @@
+class solution {
+    public int rob(int[] nums) {
+        int[] arr1 = new int[nums.length-1];
+        int[] arr2 = new int[nums.length-1];
+        for(int i=0l i<nums.length-1;i++){
+            arr1[i] = nums[i];
+            arr2[i] = nums[i+1];
+        }
+        return Math.max( robHelp(arr1), robHelp(arr2));
+
+    }
+    
